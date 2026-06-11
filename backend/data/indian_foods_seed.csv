@@ -1,0 +1,202 @@
+food_name,food_name_hindi,food_name_marathi,category,region,source,serving_size_g,serving_description,calories_per_100g,protein_g,carbs_g,fat_g,fiber_g,sugar_g,sodium_mg,iron_mg,calcium_mg,vitamin_c_mg
+Wheat Roti / Chapati,गेहूं की रोटी,गव्हाची पोळी,Grains & Cereals,Pan-India,ifct,35,1 medium roti,297,7.9,56.4,3.7,3.9,0.5,4,1.8,15,0
+Plain Paratha,सादा पराठा,साधा पराठा,Grains & Cereals,North India,computed,60,1 medium paratha,326,7.2,45.8,12.4,3.5,0.4,8,1.6,12,0
+Aloo Paratha,आलू पराठा,बटाट्याचा पराठा,Grains & Cereals,North India,computed,80,1 medium paratha,280,6.1,42.5,9.8,3.2,0.8,120,1.4,18,5
+Gobi Paratha,गोभी पराठा,फ्लॉवरचा पराठा,Grains & Cereals,North India,computed,80,1 medium paratha,268,6.4,40.2,9.2,3.8,0.6,95,1.3,35,22
+Methi Paratha,मेथी पराठा,मेथीचा पराठा,Grains & Cereals,North India,computed,80,1 medium paratha,275,7.1,41.8,9.5,4.2,0.4,85,2.1,48,8
+Naan,नान,नान,Grains & Cereals,North India,computed,90,1 piece,310,8.5,55.2,6.8,2.1,2.4,480,1.5,22,0
+Jowar Bhakri,ज्वार की भाकरी,ज्वारीची भाकरी,Grains & Cereals,Maharashtra,ifct,80,1 medium bhakri,349,10.4,72.6,1.9,10.2,1.2,5,4.1,25,0
+Puri,पूरी,पुरी,Grains & Cereals,Pan-India,computed,35,1 medium puri,434,7.8,47.5,24.2,2.8,0.5,6,1.6,14,0
+Phulka,फुल्का,फुलका,Grains & Cereals,Pan-India,computed,25,1 phulka,260,7.9,52.1,1.8,3.8,0.4,3,1.7,13,0
+White Rice Cooked,सफेद चावल,पांढरा भात,Grains & Cereals,Pan-India,ifct,150,1 katori (medium bowl),130,2.7,28.2,0.3,0.4,0.0,1,0.2,10,0
+Brown Rice Cooked,ब्राउन चावल,ब्राउन भात,Grains & Cereals,Pan-India,ifct,150,1 katori,122,2.6,25.6,0.9,1.8,0.0,4,0.5,10,0
+Jeera Rice,जीरा राइस,जिरा भात,Grains & Cereals,Pan-India,computed,150,1 katori,148,3.0,28.5,3.2,0.6,0.2,8,0.4,12,0
+Vegetable Pulao,सब्ज़ी पुलाव,भाज्यांचा पुलाव,Grains & Cereals,Pan-India,computed,200,1 plate,162,3.5,28.8,4.2,1.8,1.2,145,0.6,18,3
+Vegetable Biryani,सब्ज़ी बिरयानी,भाज्यांची बिर्याणी,Grains & Cereals,Pan-India,computed,250,1 plate,185,4.2,30.5,6.2,1.5,1.8,285,0.8,22,2
+Poha Cooked,पोहा,पोहे,Grains & Cereals,Maharashtra,computed,120,1 medium plate,152,2.5,30.8,2.8,1.2,1.5,180,1.2,10,5
+Upma,उपमा,उपमा,Grains & Cereals,South India,computed,150,1 medium bowl,145,3.8,24.5,4.2,1.8,0.8,220,0.8,15,3
+Plain Dosa,सादा डोसा,साधा डोसा,Grains & Cereals,South India,computed,80,1 piece,133,3.4,24.5,2.8,1.1,0.5,165,0.6,12,0
+Masala Dosa,मसाला डोसा,मसाला डोसा,Grains & Cereals,South India,computed,150,1 piece with filling,162,4.1,26.8,5.1,1.8,0.8,285,0.9,22,8
+Rava Dosa,रवा डोसा,रवा डोसा,Grains & Cereals,South India,computed,80,1 piece,140,3.8,23.2,3.8,0.9,0.4,195,0.5,14,0
+Idli,इडली,इडली,Grains & Cereals,South India,ifct,30,1 piece (30 g),58,2.1,11.4,0.4,0.5,0.2,85,0.5,8,0
+Uttapam,उत्तपम,उत्तपम,Grains & Cereals,South India,computed,100,1 medium piece,118,3.5,20.5,2.8,1.4,1.2,210,0.7,22,5
+White Bread,सफेद ब्रेड,पांढरा ब्रेड,Grains & Cereals,Pan-India,ifct,30,1 slice,265,8.0,49.0,3.6,2.7,4.8,480,2.5,80,0
+Brown Bread,ब्राउन ब्रेड,ब्राउन ब्रेड,Grains & Cereals,Pan-India,ifct,30,1 slice,247,8.8,44.5,3.5,4.2,3.2,450,2.8,75,0
+Oats Porridge,ओट्स दलिया,ओट्सची लापशी,Grains & Cereals,Pan-India,computed,200,1 medium bowl,68,2.4,11.8,1.4,1.1,0.2,48,0.7,22,0
+Daliya / Broken Wheat,दलिया,गव्हाची लापशी,Grains & Cereals,North India,ifct,150,1 medium bowl,108,3.5,20.8,1.2,3.5,0.8,15,1.2,18,0
+Sabudana Khichdi,साबूदाना खिचड़ी,साबुदाण्याची खिचडी,Grains & Cereals,Maharashtra,computed,150,1 medium plate,218,2.8,40.5,5.8,1.2,1.5,125,0.8,25,5
+Thalipeeth,थालीपीठ,थालीपीठ,Grains & Cereals,Maharashtra,computed,80,1 piece,305,9.2,52.4,7.2,5.8,1.2,145,2.5,42,3
+Thepla,थेपला,थेपला,Grains & Cereals,Gujarat,computed,60,1 piece,285,8.4,44.8,8.5,4.8,1.2,185,2.2,65,8
+Makki Roti,मक्की की रोटी,मक्याची भाकरी,Grains & Cereals,Punjab,ifct,60,1 medium roti,316,7.5,64.2,2.8,4.5,1.5,4,1.8,8,0
+Appam,अप्पम,अप्पम,Grains & Cereals,Kerala,computed,50,1 piece,118,2.8,23.5,1.2,0.8,1.5,95,0.5,10,0
+Puttu,पुट्टू,पुट्टू,Grains & Cereals,Kerala,computed,100,1 serving,145,3.2,30.8,0.8,2.2,0.5,25,0.8,12,0
+Toor / Arhar Dal,तुअर / अरहर दाल,तूर डाळ,Dals & Legumes,Pan-India,ifct,150,1 katori,104,7.2,15.8,0.8,3.5,0.8,8,2.1,32,2
+Moong Dal Yellow,पीली मूंग दाल,पिवळी मूग डाळ,Dals & Legumes,Pan-India,ifct,150,1 katori,97,6.8,14.2,0.5,3.2,0.6,6,1.4,28,1
+Moong Dal Green,हरी मूंग दाल,हिरवी मूग डाळ,Dals & Legumes,Pan-India,ifct,150,1 katori,87,6.5,12.8,0.4,4.1,0.5,5,1.6,32,4
+Masoor Dal,मसूर दाल,मसूर डाळ,Dals & Legumes,Pan-India,ifct,150,1 katori,98,6.8,14.5,0.5,3.8,0.7,8,2.4,18,1
+Chana Dal,चना दाल,चण्याची डाळ,Dals & Legumes,Pan-India,ifct,150,1 katori,118,7.5,18.2,1.2,4.5,1.2,6,2.0,42,1
+Urad Dal,उड़द दाल,उडीद डाळ,Dals & Legumes,Pan-India,ifct,150,1 katori,105,7.8,14.8,0.9,3.9,0.5,7,1.8,38,0
+Rajma Cooked,राजमा,राजमा,Dals & Legumes,North India,computed,150,1 katori,127,8.4,20.2,0.8,6.4,0.5,245,2.8,35,2
+Chole / Chana Masala,छोले,छोले,Dals & Legumes,North India,computed,150,1 katori,164,8.9,22.5,5.2,6.2,1.5,285,3.2,48,3
+Lobhia / Black-eyed Peas,लोबिया,चवळी,Dals & Legumes,Pan-India,ifct,150,1 katori,112,7.8,18.5,0.5,5.0,2.2,185,2.0,22,1
+Moong Sprouts Raw,मूंग अंकुरित,मोड आलेली मूग,Dals & Legumes,Pan-India,ifct,60,2 tablespoons,30,3.0,4.2,0.2,1.8,2.0,6,0.9,13,14
+Sambar,सांभर,सांबार,Dals & Legumes,South India,computed,150,1 katori,48,2.5,6.8,1.2,2.2,2.0,245,1.0,28,8
+Dal Tadka,दाल तड़का,डाळ तडका,Dals & Legumes,Pan-India,computed,150,1 katori,112,6.5,14.8,3.5,3.5,0.8,285,1.8,35,2
+Dal Fry,दाल फ्राई,डाळ फ्राय,Dals & Legumes,Pan-India,computed,150,1 katori,118,6.8,15.2,4.2,3.8,1.0,320,2.0,38,2
+Dal Makhani,दाल मखनी,डाळ मखनी,Dals & Legumes,North India,computed,150,1 katori,158,7.8,15.5,7.8,4.5,1.5,380,2.5,65,2
+Pithla / Zunka,पीठला / झुणका,पिठलं / झुणका,Dals & Legumes,Maharashtra,computed,100,1 medium serving,168,8.5,18.5,6.8,4.2,1.8,245,2.5,42,3
+Matki Usal,मटकी उसाल,मटकीची उसळ,Dals & Legumes,Maharashtra,computed,150,1 katori,125,8.2,18.5,2.5,5.8,1.5,215,2.8,38,5
+Misal Pav Gravy,मिसळ पाव,मिसळ पाव,Dals & Legumes,Maharashtra,computed,150,1 katori (gravy only),118,6.5,16.2,3.8,5.2,2.0,358,2.5,42,8
+Rasam,रसम,रसम,Dals & Legumes,South India,computed,150,1 small bowl,32,1.2,5.5,0.8,1.2,1.5,285,0.8,18,12
+Kadhi,कढ़ी,कढी,Dals & Legumes,Pan-India,computed,150,1 katori,72,3.2,8.5,2.8,0.8,3.5,245,0.5,65,1
+Varan,वरण,वरण,Dals & Legumes,Maharashtra,computed,150,1 katori,95,6.2,13.5,1.8,3.5,0.8,85,1.8,28,1
+Aloo Gobi,आलू गोभी,बटाटा फ्लॉवर,Vegetables,Pan-India,computed,150,1 katori,112,2.8,15.5,4.8,3.2,2.5,285,0.8,28,28
+Aloo Matar,आलू मटर,बटाटा वाटाणा,Vegetables,Pan-India,computed,150,1 katori,108,3.2,14.8,4.2,2.8,2.8,265,1.0,22,18
+Bhindi Fry,भिंडी फ्राई,भेंडीची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,95,2.1,7.8,5.8,4.2,1.5,185,0.9,85,22
+Baingan Bharta,बैंगन भर्ता,वांग्याचे भरीत,Vegetables,Pan-India,computed,100,1 medium serving,85,2.2,8.5,4.8,3.5,3.5,245,0.8,22,8
+Palak Sabzi,पालक सब्ज़ी,पालकाची भाजी,Vegetables,Pan-India,ifct,100,1 medium serving,48,3.5,4.2,1.5,3.2,0.8,65,3.5,135,28
+Cabbage Sabzi,पत्तागोभी सब्ज़ी,कोबीची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,72,1.8,8.5,3.5,2.8,3.5,195,0.6,42,35
+Mixed Vegetable Curry,मिश्र सब्ज़ी,मिश्र भाज्या,Vegetables,Pan-India,computed,150,1 katori,95,2.5,10.5,4.8,2.8,2.8,285,1.0,35,18
+Lauki Sabzi,लौकी की सब्ज़ी,दुधी भोपळ्याची भाजी,Vegetables,Pan-India,computed,150,1 katori,55,1.5,6.5,2.5,2.2,2.8,145,0.5,28,8
+Tinda Sabzi,टिंडा सब्ज़ी,टिंड्याची भाजी,Vegetables,North India,computed,100,1 medium serving,62,1.8,7.2,2.8,2.0,2.2,165,0.5,22,12
+Karela Sabzi,करेला सब्ज़ी,कारल्याची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,78,2.0,8.5,3.8,3.5,1.5,175,0.8,28,52
+Green Beans Sabzi,फ्रेंच बींस सब्ज़ी,फरसबीची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,68,1.8,7.5,2.8,3.2,2.5,148,0.8,42,12
+Carrot Raw,गाजर (कच्ची),गाजर (कच्चे),Vegetables,Pan-India,ifct,50,1 medium carrot,48,0.9,10.6,0.2,2.9,4.7,35,0.4,48,6
+Carrot Cooked,गाजर की सब्ज़ी,गाजरची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,65,1.2,10.5,2.2,2.5,4.5,185,0.5,38,4
+Cucumber Raw,खीरा / ककड़ी,काकडी,Vegetables,Pan-India,ifct,100,1 medium piece,13,0.5,2.5,0.1,0.5,1.5,2,0.2,10,7
+Tomato Raw,टमाटर,टोमॅटो,Vegetables,Pan-India,ifct,100,1 medium tomato,20,0.9,3.6,0.2,1.2,2.6,5,0.4,13,27
+Onion Raw,प्याज (कच्चा),कांदा (कच्चा),Vegetables,Pan-India,ifct,50,1 medium onion,50,1.2,11.1,0.1,1.8,4.7,4,0.4,23,11
+Capsicum / Bell Pepper,शिमला मिर्च,ढोबळी मिरची,Vegetables,Pan-India,ifct,80,1 medium capsicum,32,1.4,4.6,0.3,2.1,4.2,3,0.5,12,80
+Methi Leaves Sabzi,मेथी की सब्ज़ी,मेथीची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,72,3.5,7.5,3.2,4.2,1.2,175,1.8,165,12
+Drumstick Sabzi,सहजन की सब्ज़ी,शेवगाची भाजी,Vegetables,South India,computed,100,1 medium serving,55,1.8,6.5,1.8,3.2,2.5,142,0.8,25,42
+Raw Banana Sabzi,कच्चे केले की सब्ज़ी,कच्च्या केळ्याची भाजी,Vegetables,South India,computed,100,1 medium serving,105,1.5,18.5,3.8,2.8,3.2,165,0.8,12,12
+Pav Bhaji,पाव भाजी,पाव भाजी,Vegetables,Maharashtra,computed,200,1 plate (bhaji only),125,3.2,16.5,5.5,2.8,3.5,485,1.2,35,22
+Veg Kolhapuri,वेज कोल्हापुरी,भाजी कोल्हापुरी,Vegetables,Maharashtra,computed,150,1 katori,148,4.2,14.5,8.5,3.8,2.8,385,1.5,48,18
+Avial,अवियल,अवियल,Vegetables,Kerala,computed,150,1 katori,95,2.2,9.5,5.2,3.5,3.5,245,0.8,42,25
+Poriyal,पोरियल,पोरियल,Vegetables,Tamil Nadu,computed,100,1 medium serving,82,2.5,9.2,3.8,3.2,2.2,185,0.8,35,18
+Kootu,कूटू,कूट,Vegetables,Tamil Nadu,computed,150,1 katori,98,4.5,12.5,3.2,4.5,1.8,225,1.5,42,8
+Undhiyu,उंधियू,उंधीयू,Vegetables,Gujarat,computed,150,1 katori,145,5.5,18.5,5.8,5.5,3.5,285,2.0,55,15
+Palak Paneer,पालक पनीर,पालक पनीर,Vegetables,North India,computed,150,1 katori,155,8.5,6.8,10.5,2.8,1.5,325,2.5,165,12
+Dum Aloo,दम आलू,दम बटाटा,Vegetables,North India,computed,150,1 katori,135,2.5,18.5,6.2,2.5,2.5,285,0.8,22,8
+Arbi Sabzi,अरबी की सब्ज़ी,आळूची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,112,2.2,18.5,3.5,2.8,0.8,165,0.8,32,5
+Kaddu Sabzi,कद्दू की सब्ज़ी,भोपळ्याची भाजी,Vegetables,Pan-India,computed,100,1 medium serving,62,1.5,8.5,2.8,2.5,3.8,145,0.5,22,10
+Full Cream Milk,फुल क्रीम दूध,फुल क्रीम दूध,Dairy,Pan-India,ifct,240,1 glass (240 ml),62,3.2,4.7,3.4,0.0,4.7,43,0.1,113,1
+Toned Milk,टोंड दूध,टोंड दूध,Dairy,Pan-India,ifct,240,1 glass (240 ml),44,3.0,4.5,1.5,0.0,4.5,46,0.1,115,1
+Double Toned Milk,डबल टोंड दूध,डबल टोंड दूध,Dairy,Pan-India,ifct,240,1 glass (240 ml),35,2.8,4.5,0.5,0.0,4.5,48,0.1,112,1
+Curd / Dahi,दही,दही,Dairy,Pan-India,ifct,100,1 small katori,60,3.1,3.4,4.3,0.0,3.4,36,0.1,121,0
+Paneer Raw,पनीर,पनीर,Dairy,Pan-India,ifct,80,80 g block,321,18.3,3.7,25.1,0.0,3.7,28,0.5,480,0
+Paneer in Gravy,पनीर सब्ज़ी,पनीरची भाजी,Dairy,Pan-India,computed,150,1 katori,178,10.2,6.5,13.5,1.0,3.5,345,0.8,185,5
+Buttermilk / Chaas,छाछ / मट्ठा,ताक,Dairy,Pan-India,ifct,200,1 glass (200 ml),15,0.8,1.8,0.4,0.0,1.5,185,0.1,42,0
+Lassi Sweet,मीठी लस्सी,गोड लस्सी,Dairy,Pan-India,computed,250,1 glass (250 ml),78,2.8,12.5,2.2,0.0,11.5,38,0.1,95,0
+Lassi Salted,नमकीन लस्सी,खारी लस्सी,Dairy,Pan-India,computed,250,1 glass (250 ml),42,2.5,4.5,2.0,0.0,3.8,285,0.1,88,0
+Ghee,घी,तूप,Dairy,Pan-India,ifct,5,1 tsp (5 g) / 1 tbsp (15 g),900,0.0,0.0,99.7,0.0,0.0,4,0.1,1,0
+Butter,मक्खन,लोणी,Dairy,Pan-India,ifct,10,1 pat (10 g),729,0.5,0.1,81.0,0.0,0.1,576,0.1,24,0
+Processed Cheese,प्रोसेस्ड चीज़,प्रोसेस्ड चीज,Dairy,Pan-India,ifct,25,1 slice (25 g),315,20.0,2.0,25.0,0.0,1.5,785,0.3,550,0
+Boondi Raita,बूंदी रायता,बुंदी रायते,Dairy,Pan-India,computed,100,1 small katori,72,3.5,7.5,2.8,0.2,5.5,185,0.3,95,1
+Cucumber Raita,खीरा रायता,काकडीचे रायते,Dairy,Pan-India,computed,100,1 small katori,55,2.8,5.5,2.5,0.5,4.5,125,0.2,102,3
+Kheer,खीर,खीर,Dairy,Pan-India,computed,150,1 medium bowl,172,4.5,28.5,5.2,0.2,22.5,45,0.5,115,0
+Mishti Doi,मिष्टी दोई,मिष्टी दोई,Dairy,East India,computed,100,1 small earthen pot,128,5.2,18.5,3.8,0.0,17.2,48,0.1,142,0
+Shrikhand,श्रीखंड,श्रीखंड,Dairy,Maharashtra,computed,100,1 small katori,235,7.5,35.5,8.5,0.0,33.8,38,0.2,215,0
+Chicken Curry Bone-in,चिकन करी,चिकन करी,Protein - Non-veg,Pan-India,computed,150,1 piece + gravy,185,18.5,5.2,10.5,0.8,1.5,385,1.5,18,3
+Chicken Tikka,चिकन टिक्का,चिकन टिक्का,Protein - Non-veg,North India,computed,120,3 pieces,165,24.5,3.2,6.2,0.5,0.8,485,1.2,15,2
+Tandoori Chicken,तंदूरी चिकन,तंदूरी चिकन,Protein - Non-veg,North India,computed,200,1/2 leg piece,155,25.2,3.5,5.2,0.5,1.2,520,1.4,12,2
+Butter Chicken,बटर चिकन,बटर चिकन,Protein - Non-veg,North India,computed,150,1 katori,195,18.5,6.5,11.5,1.0,3.5,485,1.2,35,5
+Egg Boiled,उबला अंडा,उकडलेले अंडे,Protein - Non-veg,Pan-India,ifct,50,1 egg (50 g),155,12.6,1.1,10.6,0.0,1.1,124,1.8,56,0
+Egg Fried,तला अंडा,तळलेले अंडे,Protein - Non-veg,Pan-India,computed,50,1 egg (50 g),196,13.5,1.2,15.2,0.0,1.0,205,1.8,52,0
+Egg Omelette,अंडा ऑमलेट,अंडी ऑम्लेट,Protein - Non-veg,Pan-India,computed,100,2-egg omelette,185,13.2,2.5,13.8,0.2,0.8,285,1.6,48,2
+Egg Bhurji,अंडा भुर्जी,अंडी भुर्जी,Protein - Non-veg,Pan-India,computed,100,1 medium serving (2 eggs),175,12.5,4.5,12.5,0.5,1.5,345,1.5,52,5
+Fish Curry,मछली करी,माशाची आमटी,Protein - Non-veg,Pan-India,computed,150,1 piece + gravy,145,15.5,5.2,6.8,0.5,1.5,385,1.0,45,3
+Fried Fish,तली मछली,तळलेला मासा,Protein - Non-veg,Pan-India,computed,100,1 medium piece,225,20.5,8.5,12.5,0.5,0.5,425,1.2,35,0
+Prawn Curry,झींगा करी,कोळंबी करी,Protein - Non-veg,Pan-India,computed,150,1 katori,148,16.5,5.8,6.5,0.5,1.8,485,1.5,58,5
+Mutton Curry,मटन करी,मटण करी,Protein - Non-veg,Pan-India,computed,150,1 piece + gravy,218,20.5,5.2,13.5,0.5,1.2,428,2.8,22,2
+Keema,कीमा,कीमा,Protein - Non-veg,Pan-India,computed,150,1 katori,218,20.2,6.5,13.2,1.2,2.0,445,3.0,28,5
+Chicken Biryani,चिकन बिरयानी,चिकन बिर्याणी,Protein - Non-veg,Pan-India,computed,300,1 plate,195,12.5,24.5,5.5,1.0,0.8,385,1.2,28,2
+Egg Biryani,अंडा बिरयानी,अंडी बिर्याणी,Protein - Non-veg,Pan-India,computed,250,1 plate,182,8.5,25.5,6.2,0.8,0.5,345,1.0,38,1
+Fish Fry,मछली फ्राई,मासे फ्राय,Protein - Non-veg,Pan-India,computed,100,1 medium piece,245,22.5,9.5,13.5,0.5,0.5,485,1.2,42,0
+Chicken 65,चिकन 65,चिकन 65,Protein - Non-veg,South India,computed,150,1 medium serving,265,22.5,12.5,15.2,0.8,1.5,685,1.5,28,3
+Seekh Kebab,सीख कबाब,सीख कबाब,Protein - Non-veg,North India,computed,100,2 pieces,245,22.5,5.5,15.5,0.8,0.8,585,2.5,18,2
+Shammi Kebab,शामी कबाब,शामी कबाब,Protein - Non-veg,North India,computed,80,2 pieces,235,20.5,8.5,14.5,1.2,1.0,545,2.2,22,2
+Egg Curry,अंडा करी,अंडी करी,Protein - Non-veg,Pan-India,computed,150,2 eggs + gravy,168,11.5,5.5,11.8,0.8,2.0,365,1.8,55,5
+Samosa,समोसा,समोसा,Snacks & Street Food,Pan-India,computed,60,1 piece (60 g),262,5.5,28.5,14.5,2.5,1.5,385,1.2,18,8
+Vada Pav,वड़ा पाव,वडापाव,Snacks & Street Food,Maharashtra,computed,130,1 piece,255,5.8,36.5,9.8,2.5,2.5,485,1.2,28,5
+Pav Bhaji Plate,पाव भाजी (थाली),पाव भाजी (संपूर्ण),Snacks & Street Food,Maharashtra,computed,300,1 plate (bhaji + 2 pav),178,4.5,25.5,7.2,2.5,3.8,525,1.3,42,18
+Bhel Puri,भेल पुरी,भेळ पुरी,Snacks & Street Food,Maharashtra,computed,100,1 medium plate,178,4.5,32.5,4.8,2.8,4.5,585,1.8,42,5
+Sev Puri,सेव पुरी,शेव पुरी,Snacks & Street Food,Maharashtra,computed,100,6 pieces,228,5.2,32.5,9.5,2.5,4.2,625,1.5,38,8
+Kachori,कचौरी,कचोरी,Snacks & Street Food,North India,computed,60,1 piece (60 g),405,8.5,42.5,22.5,3.5,1.5,325,1.8,28,2
+Mixed Pakora,मिश्र पकौड़ा,मिश्र भजी,Snacks & Street Food,Pan-India,computed,100,6-8 pieces,285,7.5,28.5,16.5,3.5,1.5,345,2.0,45,5
+Onion Pakora,प्याज पकौड़ा,कांदाभजी,Snacks & Street Food,Pan-India,computed,100,6-8 pieces,268,6.8,28.2,15.2,2.8,2.5,285,1.8,38,8
+Medu Vada,मेदू वडा,मेदू वडा,Snacks & Street Food,South India,computed,45,1 piece (45 g),235,7.8,22.5,13.5,3.5,0.5,285,1.5,42,0
+Aloo Bonda,आलू बोंडा,बटाटा बोंडा,Snacks & Street Food,South India,computed,50,1 piece (50 g),258,6.5,28.5,13.8,2.8,1.2,325,1.2,28,5
+Pani Puri,पानी पुरी / गोल गप्पे,पाणी पुरी,Snacks & Street Food,Pan-India,computed,120,6 pieces with pani,162,3.5,28.5,4.5,2.2,3.5,425,1.2,22,3
+Dabeli,दाबेली,दाबेली,Snacks & Street Food,Gujarat,computed,130,1 piece,255,6.5,38.5,9.5,3.2,8.5,485,1.5,35,5
+Aloo Tikki,आलू टिक्की,बटाट्याची टिकी,Snacks & Street Food,North India,computed,80,1 piece (80 g),195,3.8,28.5,7.8,2.5,1.5,285,1.0,18,8
+Bread Pakora,ब्रेड पकौड़ा,ब्रेड भजी,Snacks & Street Food,North India,computed,100,1 piece,252,7.2,32.5,11.5,2.5,1.5,425,1.5,45,2
+Veg Cutlet,वेज कटलेट,भाज्यांचे कटलेट,Snacks & Street Food,Pan-India,computed,80,1 piece (80 g),218,5.5,28.5,9.5,3.0,2.5,385,1.2,28,8
+Murukku / Chakli,मुरुक्कू / चकली,चकली,Snacks & Street Food,South India,computed,30,5-6 pieces,478,8.5,58.5,24.5,3.5,0.5,425,2.5,35,0
+Namkeen Mixture,नमकीन मिक्स्चर,नमकीन मिश्रण,Snacks & Street Food,Pan-India,computed,30,1 small handful,452,10.5,52.5,22.5,4.5,2.5,785,2.8,42,0
+Chivda,चिवड़ा,चिवडा,Snacks & Street Food,Maharashtra,computed,30,1 small handful,398,9.5,58.5,15.5,3.2,2.5,585,2.5,32,0
+Roasted Chana,भुना चना,भाजलेले हरभरे,Snacks & Street Food,Pan-India,ifct,30,1 small handful,370,22.5,52.5,5.5,15.5,6.5,35,4.5,75,0
+Papdi Chaat,पापड़ी चाट,पापडी चाट,Snacks & Street Food,North India,computed,100,1 medium plate,225,5.5,30.5,9.5,2.5,6.5,485,1.5,65,5
+Banana,केला,केळे,Fruits,Pan-India,ifct,120,1 medium banana,89,1.1,22.8,0.3,2.6,12.2,1,0.3,5,8
+Apple,सेब,सफरचंद,Fruits,Pan-India,ifct,150,1 medium apple,52,0.3,13.8,0.2,2.4,10.4,1,0.1,6,5
+Mango Ripe,आम,आंबा,Fruits,Pan-India,ifct,200,1 medium mango (edible),60,0.8,15.0,0.4,1.6,13.7,1,0.2,11,36
+Papaya Ripe,पपीता,पपई,Fruits,Pan-India,ifct,150,1 medium slice,32,0.6,7.2,0.1,1.8,5.8,8,0.5,17,57
+Guava,अमरूद,पेरू,Fruits,Pan-India,ifct,100,1 medium guava,51,0.9,11.2,0.3,5.4,8.9,2,0.3,10,212
+Chikoo / Sapota,चीकू,चिकू,Fruits,Pan-India,ifct,100,1 medium chikoo,98,0.7,21.4,1.1,5.3,14.7,12,2.0,28,6
+Grapes,अंगूर,द्राक्षे,Fruits,Pan-India,ifct,80,1 small bunch,71,0.5,16.5,0.3,0.9,14.8,2,0.5,10,1
+Pomegranate,अनार,डाळिंब,Fruits,Pan-India,ifct,150,1 medium pomegranate (arils),83,1.7,18.7,1.2,4.0,13.7,3,0.3,10,10
+Watermelon,तरबूज,टरबूज,Fruits,Pan-India,ifct,200,1 medium slice,26,0.2,6.4,0.2,0.4,5.8,1,0.2,7,6
+Orange / Mosambi,मोसंबी / संतरा,मोसंबी / संत्रे,Fruits,Pan-India,ifct,130,1 medium fruit,43,0.8,9.3,0.3,2.4,8.5,0,0.7,40,50
+Pineapple,अनानास,अननस,Fruits,Pan-India,ifct,100,1 medium slice,46,0.4,10.8,0.1,1.4,9.9,1,0.2,13,39
+Custard Apple / Sitaphal,सीताफल,सीताफळ,Fruits,Pan-India,ifct,100,edible portion of 1 fruit,104,1.6,23.5,0.4,4.4,18.6,9,1.5,17,37
+Jackfruit Ripe,कटहल,फणस,Fruits,Pan-India,ifct,100,2-3 pods,98,1.9,24.0,0.3,1.5,19.1,2,0.3,37,7
+Fresh Coconut,ताजा नारियल,ओले खोबरे,Fruits,Pan-India,ifct,30,2 tbsp grated,362,4.5,13.0,41.6,9.0,6.2,20,1.7,10,3
+Dry Coconut / Copra,सूखा नारियल / खोपरा,सुके खोबरे,Fruits,Pan-India,ifct,15,1 tbsp grated,662,6.8,18.4,62.3,16.3,6.2,37,3.2,13,1
+Chai (Milk Tea),चाय,चहा,Beverages,Pan-India,computed,150,1 cup (150 ml),55,1.5,8.5,1.8,0.0,7.5,18,0.1,45,0
+Black Tea,काली चाय,काळा चहा,Beverages,Pan-India,computed,200,1 cup (200 ml),2,0.1,0.4,0.0,0.0,0.4,2,0.1,3,0
+Filter Coffee,फ़िल्टर कॉफी,फिल्टर कॉफी,Beverages,South India,computed,150,1 small tumbler (150 ml),48,1.5,6.5,1.8,0.0,5.5,25,0.1,55,0
+Cold Coffee,कोल्ड कॉफी,कोल्ड कॉफी,Beverages,Pan-India,computed,300,1 tall glass (300 ml),95,2.5,14.5,3.2,0.0,12.5,35,0.1,72,0
+Nimbu Pani,नींबू पानी,लिंबू सरबत,Beverages,Pan-India,computed,200,1 glass (200 ml),38,0.1,9.8,0.0,0.0,9.2,48,0.1,4,12
+Coconut Water,नारियल पानी,शहाळ्याचे पाणी,Beverages,Pan-India,ifct,250,1 glass / 1 tender coconut,19,0.7,3.7,0.2,1.1,2.6,105,0.3,24,2
+Mango Lassi,मैंगो लस्सी,आंबा लस्सी,Beverages,Pan-India,computed,250,1 glass (250 ml),98,2.8,17.5,2.5,0.5,16.5,38,0.2,95,12
+Sugarcane Juice,गन्ने का रस,ऊसाचा रस,Beverages,Pan-India,ifct,200,1 glass (200 ml),39,0.2,9.7,0.1,0.0,9.5,2,0.3,10,0
+Jaljeera,जलजीरा,जलजिरा,Beverages,Pan-India,computed,200,1 glass (200 ml),22,0.3,5.5,0.1,0.2,4.5,285,0.5,12,5
+Masala Chaas,मसाला छाछ,मसाला ताक,Beverages,Pan-India,computed,200,1 glass (200 ml),18,0.9,2.2,0.5,0.0,1.8,245,0.1,48,0
+Gulab Jamun,गुलाब जामुन,गुलाब जामुन,Sweets & Desserts,Pan-India,computed,50,1 piece (50 g),320,5.5,52.5,10.5,0.5,42.5,125,0.8,95,0
+Rasgulla,रसगुल्ला,रसगुल्ला,Sweets & Desserts,East India,computed,60,1 piece (60 g),186,5.5,36.5,2.5,0.0,34.5,45,0.3,98,0
+Jalebi,जलेबी,जिलबी,Sweets & Desserts,Pan-India,computed,20,1 piece (20 g),385,2.8,75.5,8.5,0.5,55.5,145,0.8,18,0
+Besan Ladoo,बेसन के लड्डू,बेसनाचे लाडू,Sweets & Desserts,Pan-India,computed,50,1 piece (50 g),458,8.5,58.5,22.5,2.5,42.5,125,2.5,65,0
+Motichoor Ladoo,मोतीचूर के लड्डू,मोतीचूरचे लाडू,Sweets & Desserts,Pan-India,computed,50,1 piece (50 g),425,7.5,62.5,18.5,1.5,48.5,145,2.0,55,0
+Barfi Plain,बर्फी,बर्फी,Sweets & Desserts,Pan-India,computed,40,1 piece (40 g),395,8.5,55.5,17.5,0.5,48.5,85,0.5,142,0
+Suji Halwa,सूजी का हलवा,रव्याचा शिरा,Sweets & Desserts,Pan-India,computed,100,1 medium serving,268,4.5,42.5,9.5,1.0,28.5,125,1.5,22,0
+Gajar Halwa,गाजर का हलवा,गाजराचा हलवा,Sweets & Desserts,Pan-India,computed,100,1 medium serving,245,4.5,38.5,8.8,2.5,32.5,85,1.0,95,2
+Payasam / Kheer,पायसम / खीर,खीर / पायस,Sweets & Desserts,Pan-India,computed,150,1 medium bowl,172,4.5,28.5,5.2,0.2,22.5,45,0.5,115,0
+Kulfi,कुल्फी,कुल्फी,Sweets & Desserts,Pan-India,computed,70,1 stick (70 g),245,6.5,28.5,12.5,0.2,26.5,55,0.3,195,0
+Modak,मोदक,मोदक,Sweets & Desserts,Maharashtra,computed,50,1 piece (50 g),225,3.5,42.5,5.5,1.5,28.5,85,1.0,18,0
+Puran Poli,पूरन पोली,पुरणपोळी,Sweets & Desserts,Maharashtra,computed,80,1 piece (80 g),295,7.5,52.5,7.5,3.5,22.5,145,2.0,35,0
+Malpua,मालपुआ,मालपुआ,Sweets & Desserts,Pan-India,computed,60,1 piece (60 g),328,5.5,48.5,13.5,0.5,32.5,125,1.0,75,0
+Sandesh,संदेश,संदेश,Sweets & Desserts,East India,computed,50,1 piece (50 g),295,11.5,35.5,12.5,0.0,32.5,35,0.3,285,0
+Peda,पेड़ा,पेढा,Sweets & Desserts,Pan-India,computed,40,1 piece (40 g),365,7.5,55.5,13.5,0.0,48.5,65,0.3,225,0
+Chikki,चिक्की,चिक्की,Sweets & Desserts,Pan-India,computed,30,1 piece (30 g),492,14.5,52.5,27.5,4.5,42.5,12,2.5,35,0
+Mango Pickle,आम का अचार,आंब्याचे लोणचे,Condiments & Add-ons,Pan-India,computed,15,1 tbsp (15 g),48,0.5,3.5,3.8,0.8,0.5,985,0.5,12,2
+Lime Pickle,नींबू का अचार,लिंबाचे लोणचे,Condiments & Add-ons,Pan-India,computed,15,1 tbsp (15 g),35,0.3,3.2,2.5,0.8,0.3,1085,0.4,18,8
+Green Chutney,हरी चटनी,हिरवी चटणी,Condiments & Add-ons,Pan-India,computed,20,1 tbsp (20 g),48,1.8,7.5,1.2,2.5,2.5,285,1.5,42,12
+Coconut Chutney,नारियल की चटनी,खोबऱ्याची चटणी,Condiments & Add-ons,South India,computed,30,2 tbsp (30 g),185,3.5,8.5,15.5,4.5,2.5,185,1.0,22,3
+Tamarind Chutney,इमली की चटनी,चिंचेची चटणी,Condiments & Add-ons,Pan-India,computed,20,1 tbsp (20 g),112,0.8,27.5,0.2,1.5,22.5,285,0.8,22,2
+Roasted Papad,भुना पापड़,भाजलेला पापड,Condiments & Add-ons,Pan-India,ifct,10,1 piece (10 g),315,22.5,52.5,4.5,5.5,0.5,985,4.5,55,0
+Fried Papad,तला पापड़,तळलेला पापड,Condiments & Add-ons,Pan-India,computed,12,1 piece (12 g),448,20.5,48.5,22.5,4.5,0.5,885,4.0,48,0
+Kachumber Salad,कचुम्बर सलाद,कोशिंबीर,Condiments & Add-ons,Pan-India,computed,100,1 small bowl,28,1.2,5.5,0.5,1.8,3.2,125,0.4,22,18
+Mukhwas,मुखवास,मुखवास,Condiments & Add-ons,Pan-India,computed,10,1 tsp (10 g),325,12.5,32.5,18.5,8.5,5.5,45,3.5,125,0
+Garlic Chutney,लहसुन की चटनी,लसूण चटणी,Condiments & Add-ons,Maharashtra,computed,20,1 tbsp (20 g),145,4.2,18.5,6.8,3.2,2.5,385,1.5,48,8
+Amti,आमटी,आमटी,Dals & Legumes,Maharashtra,computed,150,1 katori,52,2.8,8.2,1.2,1.5,2.5,185,1.0,18,3
+Masale Bhat,मसाले भात,मसाले भात,Grains & Cereals,Maharashtra,computed,200,1 plate,175,3.8,30.5,5.2,1.8,1.5,185,0.8,22,5
+Vangi Bhat,बैंगन भात,वांगी भात,Grains & Cereals,Maharashtra,computed,200,1 plate,168,3.2,28.5,5.2,2.5,1.5,185,0.8,18,3
+Dadpe Pohe,दडपे पोहे,दडपे पोहे,Grains & Cereals,Maharashtra,computed,100,1 medium plate,138,2.8,28.5,2.2,1.5,2.5,125,1.0,15,8
+Kothimbir Vadi,धनिया वड़ी,कोथिंबीर वडी,Snacks & Street Food,Maharashtra,computed,80,3-4 pieces,248,8.5,28.5,11.5,4.5,1.5,285,2.5,65,18
+Sabudana Vada,साबूदाना वडा,साबुदाणा वडा,Snacks & Street Food,Maharashtra,computed,60,1 piece (60 g),268,4.2,38.5,12.5,1.5,1.2,145,0.8,28,5
+Batata Vada,बटाटा वडा,बटाटा वडा,Snacks & Street Food,Maharashtra,computed,60,1 piece (60 g),258,5.5,30.5,13.2,2.5,1.5,285,1.0,22,8
+Bharli Vangi,भरवां बैंगन,भरली वांगी,Vegetables,Maharashtra,computed,150,2-3 small brinjals,125,3.5,10.5,8.2,3.8,3.5,285,1.2,35,8
+Batata Bhaji Dry,सूखी आलू सब्ज़ी,बटाट्याची भाजी,Vegetables,Maharashtra,computed,100,1 medium serving,118,2.2,18.5,4.5,2.2,1.5,185,0.8,15,8
+Sol Kadhi,सोल कढ़ी,सोल कढी,Beverages,Maharashtra,computed,150,1 glass (150 ml),45,0.8,4.5,3.0,0.2,2.5,95,0.3,18,2
+Aamrakhand,आम्रखंड,आम्रखंड,Dairy,Maharashtra,computed,100,1 small katori,218,6.8,32.5,7.5,0.5,30.5,35,0.2,195,8
+Shenga Chutney,मूंगफली की चटनी,शेंगदाण्याची चटणी,Condiments & Add-ons,Maharashtra,computed,20,1 tbsp (20 g),485,22.5,22.5,38.5,8.5,5.5,285,2.5,65,0
